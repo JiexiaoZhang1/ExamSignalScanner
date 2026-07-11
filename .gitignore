@@ -1,0 +1,29 @@
+.gradle/
+.idea/
+build/
+app/build/
+local.properties
+*.iml
+.DS_Store
+
+# Generated Android packages and signing material
+*.apk
+*.aab
+*.apks
+*.jks
+*.keystore
+keystore.properties
+
+# Local credentials and service configuration
+.env
+.env.*
+!.env.example
+secrets.properties
+google-services.json
+*.pem
+*.p12
+
+# Local reports and captures
+captures/
+*.hprof
+local-reports/

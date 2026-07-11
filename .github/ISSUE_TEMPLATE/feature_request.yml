@@ -1,0 +1,52 @@
+name: Feature request / 功能建议
+description: Propose a scoped improvement and explain its privacy impact / 提出范围清楚的改进并说明隐私影响
+title: "[Feature] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve / 要解决的问题
+      description: Describe the operational problem before proposing an implementation.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior / 建议行为
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered / 考虑过的替代方案
+
+  - type: dropdown
+    id: data
+    attributes:
+      label: Does this change collect, transmit, or retain more data? / 是否增加数据采集、传输或保留
+      options:
+        - No / 否
+        - Yes / 是
+        - Unsure / 不确定
+    validations:
+      required: true
+
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Privacy and false-positive impact / 隐私与误报影响
+      description: Explain permissions, storage, network behavior, retention, and heuristic limitations.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: boundary
+    attributes:
+      label: Project boundary / 项目边界
+      options:
+        - label: This proposal keeps final decisions with authorized human reviewers / 本建议仍把最终判断留给授权人工复核
+          required: true
+
